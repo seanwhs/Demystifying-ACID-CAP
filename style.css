@@ -1,0 +1,17 @@
+:root{--bg:#f3f7f5;--card:#fff;--ink:#13294b;--line:#c5d5cf;--ok:#0f7b5f;--bad:#c0342b;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1a2b;--card:#16263d;--ink:#e6eef5;--line:#334a66;--ok:#4cc9a0;--bad:#ff8178}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Source Sans 3",sans-serif}
+header{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:14px 20px;border-bottom:4px double var(--line)}
+h1,h2,h3,.brand{font-family:"Bricolage Grotesque",sans-serif;line-height:1.2}a{color:var(--ok)}
+.brand{color:var(--ink);text-decoration:none;font-size:1.2rem}nav{display:flex;gap:18px}nav a.on{color:var(--ink);font-weight:600}
+main{max-width:860px;margin:auto;padding:20px;overflow-wrap:break-word}
+button,select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--ink);border-radius:4px;padding:8px 16px;cursor:pointer;max-width:100%}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
+pre{overflow-x:auto;background:var(--card);border-left:3px solid var(--ok);padding:12px;font-size:14px}
+table{display:block;overflow-x:auto;border-collapse:collapse}td,th{border:1px solid var(--line);padding:6px 10px;vertical-align:top}img{max-width:100%;height:auto}
+.flash{width:100%;min-height:240px;font-size:1.5rem;border-width:2px}.flash.back{border-color:var(--ok)}
+.opt{display:block;width:100%;text-align:left;margin:8px 0}.right{border:3px solid var(--ok)}.wrong{border:3px solid var(--bad)}
+.link{font-size:1.4rem;font-weight:600;color:var(--ok)}.link.cut{color:var(--bad)}
+.req{background:var(--card);border:1px solid var(--line);padding:24px;min-height:130px}
+input[type=search]{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px;padding:8px;flex:1;min-width:220px}
+[aria-pressed=true]{background:var(--ink);color:var(--bg)}li.check{list-style:none}summary{cursor:pointer;font-weight:600;margin:16px 0}.flash.long{font-size:1.1rem}
